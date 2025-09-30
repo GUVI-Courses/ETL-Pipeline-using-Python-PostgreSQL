@@ -1,0 +1,7 @@
+pandas
+SQLAlchemy
+psycopg2
+APScheduler
+python-dotenv
+logging
+requests
